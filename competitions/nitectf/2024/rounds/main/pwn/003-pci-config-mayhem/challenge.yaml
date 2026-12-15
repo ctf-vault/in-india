@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: nitectf-2024-main-pwn-003
+name: PCI_Config_Mayhem
+slug: 003-pci-config-mayhem
+original_name: PCI_Config_Mayhem
+competition_id: nitectf
+edition_year: 2024
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/niteCTF/2024/pwn/PCI_Config_Mayhem
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null

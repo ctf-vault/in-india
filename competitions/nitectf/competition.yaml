@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: nitectf
+name: niteCTF
+country: IN
+organizer:
+  name: Cryptonite
+  website: https://www.manipal.edu/mu.html
+website: https://nitectf.cryptonitemit.in/
+description: niteCTF is a capture-the-flag competition organised by Cryptonite. The archive contains 5 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/663/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1449
+  url: https://ctftime.org/event/1449/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1758
+  url: https://ctftime.org/event/1758/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2207
+  url: https://ctftime.org/event/2207/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2461
+  url: https://ctftime.org/event/2461/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2851
+  url: https://ctftime.org/event/2851/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/niteCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

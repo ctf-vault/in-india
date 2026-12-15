@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: nitectf
+edition_year: 2024
+division_id: null
+name: Main
+original_name: '2024'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2024-12-13'
+  end: '2024-12-15'
+statistics:
+  challenge_count: 26
+  participant_count: 167
+references:
+- title: CTFtime event 2461
+  url: https://ctftime.org/event/2461/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/niteCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null

@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: nitectf-2023-main-ir-005
+name: coup_de_reseau
+slug: 005-coup-de-reseau
+original_name: coup_de_reseau
+competition_id: nitectf
+edition_year: 2023
+division_id: null
+round_id: main
+category: ir
+original_category: IR
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/niteCTF/2023/IR/coup_de_reseau
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
