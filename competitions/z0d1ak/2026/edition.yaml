@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: z0d1ak-2026
+competition_id: z0d1ak
+year: 2026
+name: Z0d1ak 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-08-21'
+  end: '2026-08-23'
+statistics:
+  participant_count: 97
+  challenge_count: null
+references:
+- title: CTFtime event 3370
+  url: https://ctftime.org/event/3370/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Z0d1ak/2026/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

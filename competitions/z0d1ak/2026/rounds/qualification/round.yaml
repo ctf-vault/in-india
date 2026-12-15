@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: qualification
+competition_id: z0d1ak
+edition_year: 2026
+division_id: null
+name: Qualifiers
+original_name: 2026 Quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2026-08-21'
+  end: '2026-08-23'
+statistics:
+  challenge_count: 26
+  participant_count: 97
+references:
+- title: CTFtime event 3370
+  url: https://ctftime.org/event/3370/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Z0d1ak/2026/Quals
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
