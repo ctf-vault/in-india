@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: bi0sctf
+name: bi0sCTF
+country: IN
+organizer:
+  name: bi0s
+  website: https://www.amrita.edu/campus/amritapuri
+website: https://ctf.bi0s.in/
+description: bi0sCTF is a capture-the-flag competition organised by bi0s. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/31/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2117
+  url: https://ctftime.org/event/2117/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2672
+  url: https://ctftime.org/event/2672/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3480
+  url: https://ctftime.org/event/3480/
+  type: third_party_archive
+  accessed: '2026-12-09'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/bi0sCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

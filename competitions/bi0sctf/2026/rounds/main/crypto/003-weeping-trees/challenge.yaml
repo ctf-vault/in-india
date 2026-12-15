@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: bi0sctf-2026-main-crypto-003
+name: Weeping_Trees
+slug: 003-weeping-trees
+original_name: Weeping_Trees
+competition_id: bi0sctf
+edition_year: 2026
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 918553db7cf19f59cfd831645380605493817366
+  original_path: ctfs/bi0sCTF/2026/crypto/Weeping_Trees
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
