@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: darkcon-2021
+competition_id: darkcon
+year: 2021
+name: darkCON 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-02-20'
+  end: '2021-02-21'
+statistics:
+  participant_count: 125
+  challenge_count: null
+references:
+- title: CTFtime event 1250
+  url: https://ctftime.org/event/1250/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/darkCON/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
