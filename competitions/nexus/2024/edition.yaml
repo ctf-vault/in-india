@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: nexus-2024
+competition_id: nexus
+year: 2024
+name: Nexus 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-04-20'
+  end: '2024-04-21'
+statistics:
+  participant_count: 23
+  challenge_count: null
+references:
+- title: CTFtime event 2331
+  url: https://ctftime.org/event/2331/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Nexus/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
