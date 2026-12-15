@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: bytectf
+name: Byte
+country: IN
+organizer:
+  name: Byte Club
+  website: https://bbpspp.balbharati.org/
+website: http://ctf.byteclub.in/
+description: Byte is a capture-the-flag competition organised by Byte Club. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/340/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1114
+  url: https://ctftime.org/event/1114/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ByteCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

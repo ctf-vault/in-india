@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: bytectf-2020
+competition_id: bytectf
+year: 2020
+name: Byte 2020
+status: completed
+verification: verified
+dates:
+  start: '2020-08-24'
+  end: '2020-08-26'
+statistics:
+  participant_count: 4
+  challenge_count: null
+references:
+- title: CTFtime event 1114
+  url: https://ctftime.org/event/1114/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ByteCTF/2020
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
