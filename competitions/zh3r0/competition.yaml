@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: zh3r0
+name: Zh3r0
+country: IN
+organizer:
+  name: Zh3r0_0ffici4l
+  website: null
+website: https://ctf.zh3r0.com/
+description: Zh3r0 is a capture-the-flag competition organised by Zh3r0_0ffici4l. The archive contains 1 edition(s), from 2021 to 2021.
+metadata:
+  established_year: 2021
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/464/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1285
+  url: https://ctftime.org/event/1285/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Zh3r0
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
