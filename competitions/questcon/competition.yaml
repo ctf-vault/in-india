@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: questcon
+name: QUESTCON
+country: IN
+organizer:
+  name: OWASP_PCCOE-CORE
+  website: https://www.pccoepune.com/
+website: https://questcon.ctfd.io/
+description: QUESTCON is a capture-the-flag competition organised by OWASP_PCCOE-CORE. The archive contains 2 edition(s), from 2023 to 2024.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1001/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2141
+  url: https://ctftime.org/event/2141/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2505
+  url: https://ctftime.org/event/2505/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/QUESTCON
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
