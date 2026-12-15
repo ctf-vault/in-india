@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: bluearena-2025-main-forensics-001
+name: Forensics_Inter
+slug: 001-forensics-inter
+original_name: Forensics_Inter
+competition_id: bluearena
+edition_year: 2025
+division_id: null
+round_id: main
+category: forensics
+original_category: forensic
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/BlueArena/2025/forensic/Forensics_Inter
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
