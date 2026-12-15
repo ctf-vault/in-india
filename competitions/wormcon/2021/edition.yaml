@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: wormcon-2021
+competition_id: wormcon
+year: 2021
+name: WORMCON 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-08-28'
+  end: '2021-08-29'
+statistics:
+  participant_count: 40
+  challenge_count: null
+references:
+- title: CTFtime event 1391
+  url: https://ctftime.org/event/1391/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/WORMCON/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
