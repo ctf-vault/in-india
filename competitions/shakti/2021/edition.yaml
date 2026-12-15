@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: shakti-2021
+competition_id: shakti
+year: 2021
+name: Shakti 2021
+status: completed
+verification: verified
+dates:
+  start: '2021-04-03'
+  end: '2021-04-04'
+statistics:
+  participant_count: 84
+  challenge_count: null
+references:
+- title: CTFtime event 1251
+  url: https://ctftime.org/event/1251/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Shakti/2021
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
