@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: foobarctf
+name: FooBarCTF
+country: IN
+organizer:
+  name: Alchemists of Kernel
+  website: https://nitdgp.ac.in/
+website: https://foobarctf.nitdgplug.org/
+description: FooBarCTF is a capture-the-flag competition organised by Alchemists of Kernel. The archive contains 3 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/611/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1322
+  url: https://ctftime.org/event/1322/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1579
+  url: https://ctftime.org/event/1579/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2720
+  url: https://ctftime.org/event/2720/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/FooBarCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
