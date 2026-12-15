@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: 07ctf
+name: 07CTF
+country: IN
+organizer:
+  name: 0bscuri7y
+  website: null
+website: https://ctf.0bscuri7y.in/
+description: 07CTF is a capture-the-flag competition organised by 0bscuri7y. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1360/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3365
+  url: https://ctftime.org/event/3365/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/07CTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
