@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: init-ctf-2026
+competition_id: init-ctf
+year: 2026
+name: InIt 2026
+status: completed
+verification: verified
+dates:
+  start: '2026-11-14'
+  end: '2026-11-14'
+statistics:
+  participant_count: 49
+  challenge_count: null
+references:
+- title: CTFtime event 3467
+  url: https://ctftime.org/event/3467/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/InIt/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
