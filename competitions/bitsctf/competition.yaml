@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: bitsctf
+name: BITSCTF
+country: IN
+organizer:
+  name: BITSkrieg
+  website: http://www.bits-pilani.ac.in/Goa/
+website: https://ctf.bitskrieg.in/
+description: BITSCTF is a capture-the-flag competition organised by BITSkrieg. The archive contains 3 edition(s), from 2024 to 2026.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/182/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2235
+  url: https://ctftime.org/event/2235/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2607
+  url: https://ctftime.org/event/2607/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3122
+  url: https://ctftime.org/event/3122/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BITSCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
