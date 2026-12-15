@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: bsides-delhi-ctf
+name: BSides Delhi
+country: IN
+organizer:
+  name: c0d3_h4cki05_
+  website: https://www.amrita.edu/campus/bengaluru/
+website: https://ctf.bsidesdelhi.in/
+description: BSides Delhi is a capture-the-flag competition organised by c0d3_h4cki05_. The archive contains 2 edition(s), from 2018 to 2020.
+metadata:
+  established_year: 2018
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/540/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 700
+  url: https://ctftime.org/event/700/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1158
+  url: https://ctftime.org/event/1158/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesDelhi
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
