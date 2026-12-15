@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: bsides-indore-ctf
+name: BSides Indore
+country: IN
+organizer:
+  name: BSides Indore
+  website: null
+website: http://ctf.bsidesindore.in/
+description: BSides Indore is a capture-the-flag competition organised by BSides Indore. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/957/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2017
+  url: https://ctftime.org/event/2017/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesIndore
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
