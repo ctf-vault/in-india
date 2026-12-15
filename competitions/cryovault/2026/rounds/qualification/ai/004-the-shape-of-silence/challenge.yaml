@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: cryovault-2026-qualification-ai-004
+name: the_shape_of_silence
+slug: 004-the-shape-of-silence
+original_name: the_shape_of_silence
+competition_id: cryovault
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: ai
+original_category: ai
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/sajjadium/ctf-archives
+  commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
+  original_path: ctfs/Cryovault/2026/Quals/ai/the_shape_of_silence
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: null
+  copyright_holder: null
+  redistribution: unknown
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: null
