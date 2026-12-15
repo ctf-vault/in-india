@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: csictf
+name: csictf
+country: IN
+organizer:
+  name: csictf
+  website: https://vit.ac.in/
+website: https://ctf.csivit.com/
+description: csictf is a capture-the-flag competition organised by csictf. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/479/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1081
+  url: https://ctftime.org/event/1081/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/csictf
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
