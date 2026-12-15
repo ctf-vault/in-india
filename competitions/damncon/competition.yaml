@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: damncon
+name: Damncon
+country: IN
+organizer:
+  name: DSPH
+  website: null
+website: https://damncon.dsph.org/damncon2022
+description: Damncon is a capture-the-flag competition organised by DSPH. The archive contains 2 edition(s), from 2021 to 2022.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/684/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1481
+  url: https://ctftime.org/event/1481/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1726
+  url: https://ctftime.org/event/1726/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Damncon
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country manually reviewed and corrected.
