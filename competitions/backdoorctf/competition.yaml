@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: backdoorctf
+name: BackdoorCTF
+country: IN
+organizer:
+  name: InfoSecIITR
+  website: http://www.iitr.ac.in/
+website: https://backdoor.infoseciitr.in/
+description: BackdoorCTF is a capture-the-flag competition organised by InfoSecIITR. The archive contains 5 edition(s), from 2019 to 2025.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/49/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 850
+  url: https://ctftime.org/event/850/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1796
+  url: https://ctftime.org/event/1796/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2153
+  url: https://ctftime.org/event/2153/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2540
+  url: https://ctftime.org/event/2540/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2915
+  url: https://ctftime.org/event/2915/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BackdoorCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

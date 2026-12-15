@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: backdoorctf-2023
+competition_id: backdoorctf
+year: 2023
+name: BackdoorCTF 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-12-16'
+  end: '2023-12-18'
+statistics:
+  participant_count: 110
+  challenge_count: null
+references:
+- title: CTFtime event 2153
+  url: https://ctftime.org/event/2153/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BackdoorCTF/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

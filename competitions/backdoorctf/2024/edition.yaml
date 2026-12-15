@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: backdoorctf-2024
+competition_id: backdoorctf
+year: 2024
+name: BackdoorCTF 2024
+status: completed
+verification: verified
+dates:
+  start: '2024-12-22'
+  end: '2024-12-23'
+statistics:
+  participant_count: 151
+  challenge_count: null
+references:
+- title: CTFtime event 2540
+  url: https://ctftime.org/event/2540/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BackdoorCTF/2024
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
