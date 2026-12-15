@@ -1,0 +1,46 @@
+schema_version: '1.0'
+id: pragyan
+name: Pragyan
+country: IN
+organizer:
+  name: Pragyan
+  website: http://nitt.edu/
+website: https://ctf.prgy.in/
+description: Pragyan is a capture-the-flag competition organised by Pragyan. The archive contains 5 edition(s), from 2019 to 2026.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/97/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 755
+  url: https://ctftime.org/event/755/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1330
+  url: https://ctftime.org/event/1330/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1931
+  url: https://ctftime.org/event/1931/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2608
+  url: https://ctftime.org/event/2608/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3058
+  url: https://ctftime.org/event/3058/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pragyan
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

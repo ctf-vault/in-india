@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: pragyan
+edition_year: 2019
+division_id: null
+name: Main
+original_name: '2019'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2019-03-08'
+  end: '2019-03-10'
+statistics:
+  challenge_count: 4
+  participant_count: 166
+references:
+- title: CTFtime event 755
+  url: https://ctftime.org/event/755/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Pragyan/2019
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
