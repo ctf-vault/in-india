@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: the-odyssey-ctf-2023
+competition_id: the-odyssey-ctf
+year: 2023
+name: TheOdyssey 2023
+status: completed
+verification: verified
+dates:
+  start: '2023-07-21'
+  end: '2023-07-23'
+statistics:
+  participant_count: 77
+  challenge_count: null
+references:
+- title: CTFtime event 2029
+  url: https://ctftime.org/event/2029/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/TheOdyssey/2023
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
