@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: vishwactf-2025
+competition_id: vishwactf
+year: 2025
+name: VishwaCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-03-03'
+  end: '2025-03-05'
+statistics:
+  participant_count: 110
+  challenge_count: null
+references:
+- title: CTFtime event 2630
+  url: https://ctftime.org/event/2630/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VishwaCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

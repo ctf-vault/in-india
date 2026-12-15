@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: vishwactf
+name: VishwaCTF
+country: IN
+organizer:
+  name: CyberCellVIIT
+  website: http://www.viit.ac.in/
+website: https://vishwactf.com/
+description: VishwaCTF is a capture-the-flag competition organised by CyberCellVIIT. The archive contains 4 edition(s), from 2021 to 2025.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/599/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1286
+  url: https://ctftime.org/event/1286/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1548
+  url: https://ctftime.org/event/1548/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1904
+  url: https://ctftime.org/event/1904/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2630
+  url: https://ctftime.org/event/2630/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VishwaCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.

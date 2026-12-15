@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: vishwactf
+edition_year: 2022
+division_id: null
+name: Main
+original_name: '2022'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2022-03-19'
+  end: '2022-03-21'
+statistics:
+  challenge_count: 20
+  participant_count: 137
+references:
+- title: CTFtime event 1548
+  url: https://ctftime.org/event/1548/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VishwaCTF/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
