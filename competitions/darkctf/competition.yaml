@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: darkctf
+name: Dark
+country: IN
+organizer:
+  name: DarkArmy
+  website: null
+website: https://ctf.darkarmy.xyz/
+description: Dark is a capture-the-flag competition organised by DarkArmy. The archive contains 1 edition(s), from 2020 to 2020.
+metadata:
+  established_year: 2020
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/509/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1118
+  url: https://ctftime.org/event/1118/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DarkCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
