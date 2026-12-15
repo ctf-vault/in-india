@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: wtf
+name: wtf
+country: IN
+organizer:
+  name: Pwnst4r5
+  website: null
+website: http://wtfctf.wearemist.in/
+description: wtf is a capture-the-flag competition organised by Pwnst4r5. The archive contains 2 edition(s), from 2021 to 2022.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/560/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1373
+  url: https://ctftime.org/event/1373/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1589
+  url: https://ctftime.org/event/1589/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/wtf
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
