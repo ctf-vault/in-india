@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: kbxac
+name: KBxAc
+country: IN
+organizer:
+  name: kBxAc
+  website: null
+website: https://ctf.kbxac.xyz/
+description: KBxAc is a capture-the-flag competition organised by kBxAc. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1699/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3456
+  url: https://ctftime.org/event/3456/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KBxAc
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
