@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: blitzctf
+name: BlitzCTF
+country: IN
+organizer:
+  name: OSCTF
+  website: null
+website: https://ctf.blitzhack.xyz/
+description: BlitzCTF is a capture-the-flag competition organised by OSCTF. The archive contains 1 edition(s), from 2025 to 2025.
+metadata:
+  established_year: 2025
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1144/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2816
+  url: https://ctftime.org/event/2816/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BlitzCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
