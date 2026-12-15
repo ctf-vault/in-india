@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: grep-ctf
+name: GREP
+country: IN
+organizer:
+  name: ckc9759
+  website: null
+website: http://grep.ctf.eng.run/
+description: GREP is a capture-the-flag competition organised by ckc9759. The archive contains 1 edition(s), from 2023 to 2023.
+metadata:
+  established_year: 2023
+  recurring: false
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/918/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1958
+  url: https://ctftime.org/event/1958/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/GREP
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
