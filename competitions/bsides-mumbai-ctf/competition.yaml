@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: bsides-mumbai-ctf
+name: BSides Mumbai
+country: IN
+organizer:
+  name: DarkArmy
+  website: null
+website: https://ctf.bsidesmumbai.in/
+description: BSides Mumbai is a capture-the-flag competition organised by DarkArmy. The archive contains 3 edition(s), from 2022 to 2025.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1120/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1800
+  url: https://ctftime.org/event/1800/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2369
+  url: https://ctftime.org/event/2369/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2781
+  url: https://ctftime.org/event/2781/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/BSidesMumbai
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
