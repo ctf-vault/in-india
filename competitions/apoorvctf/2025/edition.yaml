@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: apoorvctf-2025
+competition_id: apoorvctf
+year: 2025
+name: ApoorvCTF 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-02-28'
+  end: '2025-03-02'
+statistics:
+  participant_count: 213
+  challenge_count: null
+references:
+- title: CTFtime event 2638
+  url: https://ctftime.org/event/2638/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/ApoorvCTF/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
