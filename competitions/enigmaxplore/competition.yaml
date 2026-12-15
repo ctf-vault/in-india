@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: enigmaxplore
+name: EnigmaXplore
+country: IN
+organizer:
+  name: Crispr_iiitn
+  website: http://iiitn.ac.in/
+website: https://enigmaxplore.ctfd.io/
+description: EnigmaXplore is a capture-the-flag competition organised by Crispr_iiitn. The archive contains 2 edition(s), from 2024 to 2025.
+metadata:
+  established_year: 2024
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/997/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2524
+  url: https://ctftime.org/event/2524/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2957
+  url: https://ctftime.org/event/2957/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/EnigmaXplore
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
