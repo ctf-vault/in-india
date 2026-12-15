@@ -1,0 +1,38 @@
+schema_version: '1.0'
+id: incognito
+name: INCOGNITO
+country: IN
+organizer:
+  name: Byt3Scr4pp3rs
+  website: https://iiitl.ac.in/
+website: https://incognito.axiosiiitl.dev/
+description: INCOGNITO is a capture-the-flag competition organised by Byt3Scr4pp3rs. The archive contains 3 edition(s), from 2022 to 2026.
+metadata:
+  established_year: 2022
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/413/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1632
+  url: https://ctftime.org/event/1632/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2316
+  url: https://ctftime.org/event/2316/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3225
+  url: https://ctftime.org/event/3225/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/INCOGNITO
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
