@@ -1,5 +1,5 @@
 schema_version: '1.0'
-id: vulnx
+id: vulnx-ctf
 name: VulnX
 country: IN
 organizer:

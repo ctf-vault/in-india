@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: vulnx-2024-main-uncategorized-005
-name: RSA_Labs
-slug: 005-rsa-labs
-original_name: RSA_Labs
-competition_id: vulnx
+id: vulnx-ctf-2024-main-uncategorized-009
+name: Unreadable
+slug: 009-unreadable
+original_name: Unreadable
+competition_id: vulnx-ctf
 edition_year: 2024
 division_id: null
 round_id: main
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/VulnX/2024/RSA_Labs
+  original_path: ctfs/VulnX/2024/Unreadable
 preservation:
   path: original/
   original_structure: true
