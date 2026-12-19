@@ -1,6 +1,6 @@
 schema_version: '1.0'
-id: noescape-2022
-competition_id: noescape
+id: noescape-ctf-2022
+competition_id: noescape-ctf
 year: 2022
 name: NOESCAPE 2022
 status: completed

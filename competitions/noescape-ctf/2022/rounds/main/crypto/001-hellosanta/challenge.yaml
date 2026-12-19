@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: noescape-2022-main-crypto-001
+id: noescape-ctf-2022-main-crypto-001
 name: HelloSanta
 slug: 001-hellosanta
 original_name: HelloSanta
-competition_id: noescape
+competition_id: noescape-ctf
 edition_year: 2022
 division_id: null
 round_id: main

@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: noescape-2022-main-pwn-001
-name: TheRealSanta
-slug: 001-therealsanta
-original_name: TheRealSanta
-competition_id: noescape
+id: noescape-ctf-2022-main-crypto-003
+name: JingleBells
+slug: 003-jinglebells
+original_name: JingleBells
+competition_id: noescape-ctf
 edition_year: 2022
 division_id: null
 round_id: main
-category: pwn
-original_category: pwn
+category: crypto
+original_category: crypto
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/NOESCAPE/2022/pwn/TheRealSanta
+  original_path: ctfs/NOESCAPE/2022/crypto/JingleBells
 preservation:
   path: original/
   original_structure: true
