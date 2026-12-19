@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: deconstruct-f-ctf
+name: DeconstruCT.F
+country: IN
+organizer:
+  name: GDSCVIT
+  website: https://vit.ac.in/
+website: https://ctf.dscvit.com/
+description: DeconstruCT.F is a capture-the-flag competition organised by GDSCVIT. The archive contains 2 edition(s), from 2021 to 2023.
+metadata:
+  established_year: 2021
+  recurring: true
+  formats:
+  - jeopardy
+status: inactive
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/670/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1453
+  url: https://ctftime.org/event/1453/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2042
+  url: https://ctftime.org/event/2042/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/DeconstruCT.F
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
