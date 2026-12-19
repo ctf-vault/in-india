@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: nullcon-hackim-ctf-2026-goa
+competition_id: nullcon-hackim-ctf
+year: 2026
+name: nullconHackIM 2026 GOA
+status: completed
+verification: verified
+dates:
+  start: '2026-02-07'
+  end: '2026-02-08'
+statistics:
+  participant_count: 133
+  challenge_count: null
+references:
+- title: CTFtime event 3066
+  url: https://ctftime.org/event/3066/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/nullconHackIM/2026-Goa
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
