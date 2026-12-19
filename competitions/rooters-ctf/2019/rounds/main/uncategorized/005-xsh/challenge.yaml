@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: rooters-2019-main-uncategorized-001
-name: ForkMeBaby
-slug: 001-forkmebaby
-original_name: ForkMeBaby
-competition_id: rooters
+id: rooters-ctf-2019-main-uncategorized-005
+name: xsh
+slug: 005-xsh
+original_name: xsh
+competition_id: rooters-ctf
 edition_year: 2019
 division_id: null
 round_id: main
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/Rooters/2019/ForkMeBaby
+  original_path: ctfs/Rooters/2019/xsh
 preservation:
   path: original/
   original_structure: true

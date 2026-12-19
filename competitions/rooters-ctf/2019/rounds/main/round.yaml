@@ -1,16 +1,20 @@
 schema_version: '1.0'
-id: rooters-2019
-competition_id: rooters
-year: 2019
-name: Rooters 2019
-status: completed
-verification: verified
+id: main
+competition_id: rooters-ctf
+edition_year: 2019
+division_id: null
+name: Main
+original_name: '2019'
+sequence: 1
+type: other
+delivery: online
+description: null
 dates:
   start: '2019-10-10'
   end: '2019-10-12'
 statistics:
+  challenge_count: 5
   participant_count: 44
-  challenge_count: null
 references:
 - title: CTFtime event 886
   url: https://ctftime.org/event/886/
@@ -20,5 +24,5 @@ references:
   url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/Rooters/2019
   type: third_party_archive
   accessed: '2026-12-05'
-challenge_materials_imported: true
+verification: verified
 notes: null
