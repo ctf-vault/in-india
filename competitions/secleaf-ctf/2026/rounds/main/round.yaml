@@ -1,0 +1,28 @@
+schema_version: '1.0'
+id: main
+competition_id: secleaf-ctf
+edition_year: 2026
+division_id: null
+name: Main
+original_name: '2026'
+sequence: 1
+type: other
+delivery: online
+description: null
+dates:
+  start: '2026-05-23'
+  end: '2026-05-24'
+statistics:
+  challenge_count: 24
+  participant_count: 109
+references:
+- title: CTFtime event 3136
+  url: https://ctftime.org/event/3136/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/SecLeaf/2026
+  type: third_party_archive
+  accessed: '2026-12-05'
+verification: verified
+notes: null
