@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: ehacon-2021-main-crypto-001
-name: Cat-0-Graphy
-slug: 001-cat-0-graphy
-original_name: Cat-0-Graphy
-competition_id: ehacon
+id: ehacon-ctf-2021-main-rev-003
+name: Passcode
+slug: 003-passcode
+original_name: Passcode
+competition_id: ehacon-ctf
 edition_year: 2021
 division_id: null
 round_id: main
-category: crypto
-original_category: crypto
+category: rev
+original_category: rev
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/eHaCON/2021/crypto/Cat-0-Graphy
+  original_path: ctfs/eHaCON/2021/rev/Passcode
 preservation:
   path: original/
   original_structure: true

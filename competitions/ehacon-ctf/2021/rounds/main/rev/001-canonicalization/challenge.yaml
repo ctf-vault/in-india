@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: ehacon-2021-main-rev-001
+id: ehacon-ctf-2021-main-rev-001
 name: Canonicalization
 slug: 001-canonicalization
 original_name: Canonicalization
-competition_id: ehacon
+competition_id: ehacon-ctf
 edition_year: 2021
 division_id: null
 round_id: main

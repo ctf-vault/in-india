@@ -1,20 +1,16 @@
 schema_version: '1.0'
-id: main
-competition_id: ehacon
-edition_year: 2021
-division_id: null
-name: Main
-original_name: '2021'
-sequence: 1
-type: other
-delivery: online
-description: null
+id: ehacon-ctf-2021
+competition_id: ehacon-ctf
+year: 2021
+name: eHaCON 2021
+status: completed
+verification: verified
 dates:
   start: '2021-11-07'
   end: '2021-11-09'
 statistics:
-  challenge_count: 6
   participant_count: 38
+  challenge_count: null
 references:
 - title: CTFtime event 1494
   url: https://ctftime.org/event/1494/
@@ -24,5 +20,5 @@ references:
   url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/eHaCON/2021
   type: third_party_archive
   accessed: '2026-12-05'
-verification: verified
+challenge_materials_imported: true
 notes: null

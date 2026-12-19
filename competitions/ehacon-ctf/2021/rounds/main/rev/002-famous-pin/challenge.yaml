@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: ehacon-2021-main-rev-002
+id: ehacon-ctf-2021-main-rev-002
 name: Famous_Pin
 slug: 002-famous-pin
 original_name: Famous_Pin
-competition_id: ehacon
+competition_id: ehacon-ctf
 edition_year: 2021
 division_id: null
 round_id: main

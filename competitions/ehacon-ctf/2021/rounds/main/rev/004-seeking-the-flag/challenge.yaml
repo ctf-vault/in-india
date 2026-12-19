@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: ehacon-2021-main-crypto-002
-name: Skipping_the_Ropes
-slug: 002-skipping-the-ropes
-original_name: Skipping_the_Ropes
-competition_id: ehacon
+id: ehacon-ctf-2021-main-rev-004
+name: Seeking_the_flag
+slug: 004-seeking-the-flag
+original_name: Seeking_the_flag
+competition_id: ehacon-ctf
 edition_year: 2021
 division_id: null
 round_id: main
-category: crypto
-original_category: crypto
+category: rev
+original_category: rev
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/eHaCON/2021/crypto/Skipping_the_Ropes
+  original_path: ctfs/eHaCON/2021/rev/Seeking_the_flag
 preservation:
   path: original/
   original_structure: true
