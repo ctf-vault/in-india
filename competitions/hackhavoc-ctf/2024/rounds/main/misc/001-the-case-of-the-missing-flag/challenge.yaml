@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: hackhavoc-2024-main-mobile-001
-name: APK_ocalypse_Now
-slug: 001-apk-ocalypse-now
-original_name: APK_ocalypse_Now
-competition_id: hackhavoc
+id: hackhavoc-ctf-2024-main-misc-001
+name: The_Case_of_the_Missing_Flag
+slug: 001-the-case-of-the-missing-flag
+original_name: The_Case_of_the_Missing_Flag
+competition_id: hackhavoc-ctf
 edition_year: 2024
 division_id: null
 round_id: main
-category: mobile
-original_category: mobile
+category: misc
+original_category: misc
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/HackHavoc/2024/mobile/APK_ocalypse_Now
+  original_path: ctfs/HackHavoc/2024/misc/The_Case_of_the_Missing_Flag
 preservation:
   path: original/
   original_structure: true

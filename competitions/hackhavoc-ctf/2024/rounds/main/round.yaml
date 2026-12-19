@@ -1,16 +1,20 @@
 schema_version: '1.0'
-id: hackhavoc-2024
-competition_id: hackhavoc
-year: 2024
-name: HackHavoc 2024
-status: completed
-verification: verified
+id: main
+competition_id: hackhavoc-ctf
+edition_year: 2024
+division_id: null
+name: Main
+original_name: '2024'
+sequence: 1
+type: other
+delivery: online
+description: null
 dates:
   start: '2024-10-04'
   end: '2024-10-25'
 statistics:
+  challenge_count: 8
   participant_count: null
-  challenge_count: null
 references:
 - title: CTFtime event 2532
   url: https://ctftime.org/event/2532/
@@ -20,5 +24,5 @@ references:
   url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/HackHavoc/2024
   type: third_party_archive
   accessed: '2026-12-05'
-challenge_materials_imported: true
+verification: verified
 notes: null

@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: hackhavoc-2024-main-web-001
+id: hackhavoc-ctf-2024-main-web-001
 name: Dialing_for_Danger
 slug: 001-dialing-for-danger
 original_name: Dialing_for_Danger
-competition_id: hackhavoc
+competition_id: hackhavoc-ctf
 edition_year: 2024
 division_id: null
 round_id: main

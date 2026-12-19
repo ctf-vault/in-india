@@ -1,14 +1,14 @@
 schema_version: '1.0'
-id: hackhavoc-2024-main-rev-001
-name: More_Like_Enig_me
-slug: 001-more-like-enig-me
-original_name: More_Like_Enig_me
-competition_id: hackhavoc
+id: hackhavoc-ctf-2024-main-mobile-001
+name: APK_ocalypse_Now
+slug: 001-apk-ocalypse-now
+original_name: APK_ocalypse_Now
+competition_id: hackhavoc-ctf
 edition_year: 2024
 division_id: null
 round_id: main
-category: rev
-original_category: rev
+category: mobile
+original_category: mobile
 description: null
 difficulty:
   value: null
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/HackHavoc/2024/rev/More_Like_Enig_me
+  original_path: ctfs/HackHavoc/2024/mobile/APK_ocalypse_Now
 preservation:
   path: original/
   original_structure: true
