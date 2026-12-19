@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: l3m0n-ctf
+name: L3m0n
+country: IN
+organizer:
+  name: L3m0n CTF
+  website: null
+website: https://l3m0nctf.xyz/
+description: L3m0n is a capture-the-flag competition organised by L3m0n CTF. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1468/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3485
+  url: https://ctftime.org/event/3485/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/L3m0n
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
