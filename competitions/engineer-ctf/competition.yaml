@@ -1,5 +1,5 @@
 schema_version: '1.0'
-id: engineer
+id: engineer-ctf
 name: Engineer
 country: IN
 organizer:

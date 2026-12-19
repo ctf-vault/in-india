@@ -1,6 +1,6 @@
 schema_version: '1.0'
-id: engineer-2022
-competition_id: engineer
+id: engineer-ctf-2022
+competition_id: engineer-ctf
 year: 2022
 name: Engineer 2022
 status: completed
