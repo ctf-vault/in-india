@@ -1,9 +1,9 @@
 schema_version: '1.0'
-id: boot2root-2020-main-uncategorized-002
-name: Shellcode-loooong
-slug: 002-shellcode-loooong
-original_name: Shellcode-loooong
-competition_id: boot2root
+id: boot2root-ctf-2020-main-uncategorized-004
+name: bobby-boi
+slug: 004-bobby-boi
+original_name: bobby-boi
+competition_id: boot2root-ctf
 edition_year: 2020
 division_id: null
 round_id: main
@@ -21,7 +21,7 @@ provenance:
   source_type: git
   repository: https://github.com/sajjadium/ctf-archives
   commit: 5bc289a4df1304c05effa7dfe63635511b2f5afb
-  original_path: ctfs/boot2root/2020/Shellcode-loooong
+  original_path: ctfs/boot2root/2020/bobby-boi
 preservation:
   path: original/
   original_structure: true

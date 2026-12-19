@@ -1,20 +1,16 @@
 schema_version: '1.0'
-id: main
-competition_id: boot2root
-edition_year: 2020
-division_id: null
-name: Main
-original_name: '2020'
-sequence: 1
-type: other
-delivery: online
-description: null
+id: boot2root-ctf-2020
+competition_id: boot2root-ctf
+year: 2020
+name: b00t2root 2020
+status: completed
+verification: verified
 dates:
   start: '2020-12-06'
   end: '2020-12-07'
 statistics:
-  challenge_count: 6
   participant_count: 39
+  challenge_count: null
 references:
 - title: CTFtime event 1202
   url: https://ctftime.org/event/1202/
@@ -24,5 +20,5 @@ references:
   url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/boot2root/2020
   type: third_party_archive
   accessed: '2026-12-05'
-verification: verified
+challenge_materials_imported: true
 notes: null
