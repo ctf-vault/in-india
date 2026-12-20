@@ -810,6 +810,96 @@
       "editions": [
         {
           "divisions": [],
+          "name": "BackdoorCTF 2013",
+          "path": "competitions/backdoorctf/2013",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/backdoorctf/2013/rounds/main"
+            }
+          ],
+          "year": 2013
+        },
+        {
+          "divisions": [],
+          "name": "BackdoorCTF 2014",
+          "path": "competitions/backdoorctf/2014",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/backdoorctf/2014/rounds/main"
+            }
+          ],
+          "year": 2014
+        },
+        {
+          "divisions": [],
+          "name": "BackdoorCTF 2015",
+          "path": "competitions/backdoorctf/2015",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/backdoorctf/2015/rounds/main"
+            }
+          ],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "BackdoorCTF 2016",
+          "path": "competitions/backdoorctf/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/backdoorctf/2016/rounds/main"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "BackdoorCTF 2017",
+          "path": "competitions/backdoorctf/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/backdoorctf/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "BackdoorCTF 2018",
+          "path": "competitions/backdoorctf/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/backdoorctf/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
           "name": "BackdoorCTF 2019",
           "path": "competitions/backdoorctf/2019",
           "rounds": [
@@ -970,6 +1060,21 @@
             }
           ],
           "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "BackdoorCTF 2021",
+          "path": "competitions/backdoorctf/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/backdoorctf/2021/rounds/main"
+            }
+          ],
+          "year": 2021
         },
         {
           "divisions": [],
@@ -4374,6 +4479,21 @@
         },
         {
           "divisions": [],
+          "name": "BSides Delhi 2019",
+          "path": "competitions/bsides-delhi-ctf/2019",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/bsides-delhi-ctf/2019/rounds/main"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
           "name": "BSides Delhi 2020",
           "path": "competitions/bsides-delhi-ctf/2020",
           "rounds": [
@@ -5044,6 +5164,36 @@
       "editions": [
         {
           "divisions": [],
+          "name": "Byte Bandits 2018",
+          "path": "competitions/bytebandits-ctf/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/bytebandits-ctf/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
+          "name": "Byte Bandits 2019",
+          "path": "competitions/bytebandits-ctf/2019",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/bytebandits-ctf/2019/rounds/main"
+            }
+          ],
+          "year": 2019
+        },
+        {
+          "divisions": [],
           "name": "Byte Bandits 2020",
           "path": "competitions/bytebandits-ctf/2020",
           "rounds": [
@@ -5533,6 +5683,21 @@
     },
     {
       "editions": [
+        {
+          "divisions": [],
+          "name": "cruXipher 2023",
+          "path": "competitions/cruxipher-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/cruxipher-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
         {
           "divisions": [],
           "name": "cruXipher 2024",
@@ -8514,6 +8679,21 @@
         },
         {
           "divisions": [],
+          "name": "FooBarCTF 2023",
+          "path": "competitions/foobarctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/foobarctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
+        },
+        {
+          "divisions": [],
           "name": "FooBarCTF 2025",
           "path": "competitions/foobarctf/2025",
           "rounds": [
@@ -8604,6 +8784,21 @@
             }
           ],
           "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "FooBarCTF 2026",
+          "path": "competitions/foobarctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/foobarctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
         }
       ],
       "id": "foobarctf",
@@ -8740,6 +8935,50 @@
     },
     {
       "editions": [
+        {
+          "divisions": [],
+          "name": "H4ckc0n 2018",
+          "path": "competitions/h4ckc0n-ctf/2018",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "uncategorized",
+                  "id": "h4ckc0n-ctf-2018-main-uncategorized-001",
+                  "name": "BOF",
+                  "path": "competitions/h4ckc0n-ctf/2018/rounds/main/uncategorized/001-bof",
+                  "slug": "001-bof"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "h4ckc0n-ctf-2018-main-uncategorized-002",
+                  "name": "SheSellsSeaShells",
+                  "path": "competitions/h4ckc0n-ctf/2018/rounds/main/uncategorized/002-shesellsseashells",
+                  "slug": "002-shesellsseashells"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "h4ckc0n-ctf-2018-main-uncategorized-003",
+                  "name": "SimpleYetElegent",
+                  "path": "competitions/h4ckc0n-ctf/2018/rounds/main/uncategorized/003-simpleyetelegent",
+                  "slug": "003-simpleyetelegent"
+                },
+                {
+                  "category": "uncategorized",
+                  "id": "h4ckc0n-ctf-2018-main-uncategorized-004",
+                  "name": "WarChange",
+                  "path": "competitions/h4ckc0n-ctf/2018/rounds/main/uncategorized/004-warchange",
+                  "slug": "004-warchange"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/h4ckc0n-ctf/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
         {
           "divisions": [],
           "name": "H4ckc0n 2025",
@@ -9443,57 +9682,6 @@
       "editions": [
         {
           "divisions": [],
-          "name": "HackCon 2018",
-          "path": "competitions/hackcon-ctf/2018",
-          "rounds": [
-            {
-              "challenges": [
-                {
-                  "category": "uncategorized",
-                  "id": "hackcon-ctf-2018-main-uncategorized-001",
-                  "name": "BOF",
-                  "path": "competitions/hackcon-ctf/2018/rounds/main/uncategorized/001-bof",
-                  "slug": "001-bof"
-                },
-                {
-                  "category": "uncategorized",
-                  "id": "hackcon-ctf-2018-main-uncategorized-002",
-                  "name": "SheSellsSeaShells",
-                  "path": "competitions/hackcon-ctf/2018/rounds/main/uncategorized/002-shesellsseashells",
-                  "slug": "002-shesellsseashells"
-                },
-                {
-                  "category": "uncategorized",
-                  "id": "hackcon-ctf-2018-main-uncategorized-003",
-                  "name": "SimpleYetElegent",
-                  "path": "competitions/hackcon-ctf/2018/rounds/main/uncategorized/003-simpleyetelegent",
-                  "slug": "003-simpleyetelegent"
-                },
-                {
-                  "category": "uncategorized",
-                  "id": "hackcon-ctf-2018-main-uncategorized-004",
-                  "name": "WarChange",
-                  "path": "competitions/hackcon-ctf/2018/rounds/main/uncategorized/004-warchange",
-                  "slug": "004-warchange"
-                }
-              ],
-              "division_id": null,
-              "id": "main",
-              "name": "Main",
-              "path": "competitions/hackcon-ctf/2018/rounds/main"
-            }
-          ],
-          "year": 2018
-        }
-      ],
-      "id": "hackcon-ctf",
-      "name": "HackCon",
-      "path": "competitions/hackcon-ctf"
-    },
-    {
-      "editions": [
-        {
-          "divisions": [],
           "name": "HackHavoc 2024",
           "path": "competitions/hackhavoc-ctf/2024",
           "rounds": [
@@ -10050,6 +10238,21 @@
       "editions": [
         {
           "divisions": [],
+          "name": "INCOGNITO 2021",
+          "path": "competitions/incognito-ctf/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/incognito-ctf/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        },
+        {
+          "divisions": [],
           "name": "INCOGNITO 2022",
           "path": "competitions/incognito-ctf/2022",
           "rounds": [
@@ -10077,6 +10280,21 @@
             }
           ],
           "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "INCOGNITO 2023",
+          "path": "competitions/incognito-ctf/2023",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/incognito-ctf/2023/rounds/main"
+            }
+          ],
+          "year": 2023
         },
         {
           "divisions": [],
@@ -10142,6 +10360,21 @@
             }
           ],
           "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "INCOGNITO 2025",
+          "path": "competitions/incognito-ctf/2025",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/incognito-ctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
         },
         {
           "divisions": [],
@@ -13526,6 +13759,81 @@
       "editions": [
         {
           "divisions": [],
+          "name": "nullconHackIM 2013",
+          "path": "competitions/nullcon-hackim-ctf/2013",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/nullcon-hackim-ctf/2013/rounds/main"
+            }
+          ],
+          "year": 2013
+        },
+        {
+          "divisions": [],
+          "name": "nullconHackIM 2014",
+          "path": "competitions/nullcon-hackim-ctf/2014",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/nullcon-hackim-ctf/2014/rounds/main"
+            }
+          ],
+          "year": 2014
+        },
+        {
+          "divisions": [],
+          "name": "nullconHackIM 2015",
+          "path": "competitions/nullcon-hackim-ctf/2015",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/nullcon-hackim-ctf/2015/rounds/main"
+            }
+          ],
+          "year": 2015
+        },
+        {
+          "divisions": [],
+          "name": "nullconHackIM 2016",
+          "path": "competitions/nullcon-hackim-ctf/2016",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/nullcon-hackim-ctf/2016/rounds/main"
+            }
+          ],
+          "year": 2016
+        },
+        {
+          "divisions": [],
+          "name": "nullconHackIM 2017",
+          "path": "competitions/nullcon-hackim-ctf/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/nullcon-hackim-ctf/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
+          "divisions": [],
           "name": "nullconHackIM 2018",
           "path": "competitions/nullcon-hackim-ctf/2018",
           "rounds": [
@@ -13597,6 +13905,21 @@
             }
           ],
           "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "nullconHackIM 2020",
+          "path": "competitions/nullcon-hackim-ctf/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/nullcon-hackim-ctf/2020/rounds/main"
+            }
+          ],
+          "year": 2020
         },
         {
           "divisions": [],
@@ -13897,6 +14220,21 @@
             }
           ],
           "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "nullconHackIM 2024",
+          "path": "competitions/nullcon-hackim-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/nullcon-hackim-ctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
         },
         {
           "divisions": [],
@@ -14860,6 +15198,36 @@
       "editions": [
         {
           "divisions": [],
+          "name": "Pragyan 2017",
+          "path": "competitions/pragyan-ctf/2017",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pragyan-ctf/2017/rounds/main"
+            }
+          ],
+          "year": 2017
+        },
+        {
+          "divisions": [],
+          "name": "Pragyan 2018",
+          "path": "competitions/pragyan-ctf/2018",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pragyan-ctf/2018/rounds/main"
+            }
+          ],
+          "year": 2018
+        },
+        {
+          "divisions": [],
           "name": "Pragyan 2019",
           "path": "competitions/pragyan-ctf/2019",
           "rounds": [
@@ -14901,6 +15269,21 @@
             }
           ],
           "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "Pragyan 2020",
+          "path": "competitions/pragyan-ctf/2020",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pragyan-ctf/2020/rounds/main"
+            }
+          ],
+          "year": 2020
         },
         {
           "divisions": [],
@@ -14997,6 +15380,21 @@
         },
         {
           "divisions": [],
+          "name": "Pragyan 2022",
+          "path": "competitions/pragyan-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pragyan-ctf/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
           "name": "Pragyan 2023",
           "path": "competitions/pragyan-ctf/2023",
           "rounds": [
@@ -15087,6 +15485,21 @@
             }
           ],
           "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "Pragyan 2024",
+          "path": "competitions/pragyan-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/pragyan-ctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
         },
         {
           "divisions": [],
@@ -16530,6 +16943,36 @@
             }
           ],
           "year": 2021
+        },
+        {
+          "divisions": [],
+          "name": "Shakti 2022",
+          "path": "competitions/shakti-ctf/2022",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/shakti-ctf/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "Shakti 2024",
+          "path": "competitions/shakti-ctf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/shakti-ctf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
         },
         {
           "divisions": [],
@@ -18330,6 +18773,21 @@
         },
         {
           "divisions": [],
+          "name": "VishwaCTF 2024",
+          "path": "competitions/vishwactf/2024",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/vishwactf/2024/rounds/main"
+            }
+          ],
+          "year": 2024
+        },
+        {
+          "divisions": [],
           "name": "VishwaCTF 2025",
           "path": "competitions/vishwactf/2025",
           "rounds": [
@@ -18406,6 +18864,21 @@
             }
           ],
           "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "VishwaCTF 2026",
+          "path": "competitions/vishwactf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/vishwactf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
         }
       ],
       "id": "vishwactf",
@@ -19026,6 +19499,21 @@
       "editions": [
         {
           "divisions": [],
+          "name": "Winja 2021",
+          "path": "competitions/winja-ctf/2021",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/winja-ctf/2021/rounds/main"
+            }
+          ],
+          "year": 2021
+        },
+        {
+          "divisions": [],
           "name": "Winja 2022",
           "path": "competitions/winja-ctf/2022",
           "rounds": [
@@ -19295,6 +19783,21 @@
             }
           ],
           "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "Winja 2026",
+          "path": "competitions/winja-ctf/2026",
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/winja-ctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
         }
       ],
       "id": "winja-ctf",
@@ -19469,85 +19972,85 @@
         {
           "divisions": [],
           "name": "wtf 2021",
-          "path": "competitions/wtf-ctf/2021",
+          "path": "competitions/wtfctf/2021",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "wtf-ctf-2021-main-crypto-001",
+                  "id": "wtfctf-2021-main-crypto-001",
                   "name": "Elgamal",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/crypto/001-elgamal",
+                  "path": "competitions/wtfctf/2021/rounds/main/crypto/001-elgamal",
                   "slug": "001-elgamal"
                 },
                 {
                   "category": "crypto",
-                  "id": "wtf-ctf-2021-main-crypto-002",
+                  "id": "wtfctf-2021-main-crypto-002",
                   "name": "H4ck3r_Vs_C0d3r",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/crypto/002-h4ck3r-vs-c0d3r",
+                  "path": "competitions/wtfctf/2021/rounds/main/crypto/002-h4ck3r-vs-c0d3r",
                   "slug": "002-h4ck3r-vs-c0d3r"
                 },
                 {
                   "category": "crypto",
-                  "id": "wtf-ctf-2021-main-crypto-003",
+                  "id": "wtfctf-2021-main-crypto-003",
                   "name": "Pr4nK",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/crypto/003-pr4nk",
+                  "path": "competitions/wtfctf/2021/rounds/main/crypto/003-pr4nk",
                   "slug": "003-pr4nk"
                 },
                 {
                   "category": "crypto",
-                  "id": "wtf-ctf-2021-main-crypto-004",
+                  "id": "wtfctf-2021-main-crypto-004",
                   "name": "Thr34t_M0del",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/crypto/004-thr34t-m0del",
+                  "path": "competitions/wtfctf/2021/rounds/main/crypto/004-thr34t-m0del",
                   "slug": "004-thr34t-m0del"
                 },
                 {
                   "category": "crypto",
-                  "id": "wtf-ctf-2021-main-crypto-005",
+                  "id": "wtfctf-2021-main-crypto-005",
                   "name": "V4l1DaT3",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/crypto/005-v4l1dat3",
+                  "path": "competitions/wtfctf/2021/rounds/main/crypto/005-v4l1dat3",
                   "slug": "005-v4l1dat3"
                 },
                 {
                   "category": "pwn",
-                  "id": "wtf-ctf-2021-main-pwn-001",
+                  "id": "wtfctf-2021-main-pwn-001",
                   "name": "MoM5m4g1c",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/pwn/001-mom5m4g1c",
+                  "path": "competitions/wtfctf/2021/rounds/main/pwn/001-mom5m4g1c",
                   "slug": "001-mom5m4g1c"
                 },
                 {
                   "category": "pwn",
-                  "id": "wtf-ctf-2021-main-pwn-002",
+                  "id": "wtfctf-2021-main-pwn-002",
                   "name": "Pr1ns0n_Br34k",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/pwn/002-pr1ns0n-br34k",
+                  "path": "competitions/wtfctf/2021/rounds/main/pwn/002-pr1ns0n-br34k",
                   "slug": "002-pr1ns0n-br34k"
                 },
                 {
                   "category": "pwn",
-                  "id": "wtf-ctf-2021-main-pwn-003",
+                  "id": "wtfctf-2021-main-pwn-003",
                   "name": "k3Y",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/pwn/003-k3y",
+                  "path": "competitions/wtfctf/2021/rounds/main/pwn/003-k3y",
                   "slug": "003-k3y"
                 },
                 {
                   "category": "rev",
-                  "id": "wtf-ctf-2021-main-rev-001",
+                  "id": "wtfctf-2021-main-rev-001",
                   "name": "H3ll0R3v",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/rev/001-h3ll0r3v",
+                  "path": "competitions/wtfctf/2021/rounds/main/rev/001-h3ll0r3v",
                   "slug": "001-h3ll0r3v"
                 },
                 {
                   "category": "rev",
-                  "id": "wtf-ctf-2021-main-rev-002",
+                  "id": "wtfctf-2021-main-rev-002",
                   "name": "a2Z_Pl4yGr0und",
-                  "path": "competitions/wtf-ctf/2021/rounds/main/rev/002-a2z-pl4ygr0und",
+                  "path": "competitions/wtfctf/2021/rounds/main/rev/002-a2z-pl4ygr0und",
                   "slug": "002-a2z-pl4ygr0und"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/wtf-ctf/2021/rounds/main"
+              "path": "competitions/wtfctf/2021/rounds/main"
             }
           ],
           "year": 2021
@@ -19555,51 +20058,51 @@
         {
           "divisions": [],
           "name": "wtf 2022",
-          "path": "competitions/wtf-ctf/2022",
+          "path": "competitions/wtfctf/2022",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "wtf-ctf-2022-main-crypto-001",
+                  "id": "wtfctf-2022-main-crypto-001",
                   "name": "MPR_54",
-                  "path": "competitions/wtf-ctf/2022/rounds/main/crypto/001-mpr-54",
+                  "path": "competitions/wtfctf/2022/rounds/main/crypto/001-mpr-54",
                   "slug": "001-mpr-54"
                 },
                 {
                   "category": "crypto",
-                  "id": "wtf-ctf-2022-main-crypto-002",
+                  "id": "wtfctf-2022-main-crypto-002",
                   "name": "pixels",
-                  "path": "competitions/wtf-ctf/2022/rounds/main/crypto/002-pixels",
+                  "path": "competitions/wtfctf/2022/rounds/main/crypto/002-pixels",
                   "slug": "002-pixels"
                 },
                 {
                   "category": "rev",
-                  "id": "wtf-ctf-2022-main-rev-001",
+                  "id": "wtfctf-2022-main-rev-001",
                   "name": "A_Tale_of_code",
-                  "path": "competitions/wtf-ctf/2022/rounds/main/rev/001-a-tale-of-code",
+                  "path": "competitions/wtfctf/2022/rounds/main/rev/001-a-tale-of-code",
                   "slug": "001-a-tale-of-code"
                 },
                 {
                   "category": "rev",
-                  "id": "wtf-ctf-2022-main-rev-002",
+                  "id": "wtfctf-2022-main-rev-002",
                   "name": "Vault",
-                  "path": "competitions/wtf-ctf/2022/rounds/main/rev/002-vault",
+                  "path": "competitions/wtfctf/2022/rounds/main/rev/002-vault",
                   "slug": "002-vault"
                 }
               ],
               "division_id": null,
               "id": "main",
               "name": "Main",
-              "path": "competitions/wtf-ctf/2022/rounds/main"
+              "path": "competitions/wtfctf/2022/rounds/main"
             }
           ],
           "year": 2022
         }
       ],
-      "id": "wtf-ctf",
+      "id": "wtfctf",
       "name": "wtf",
-      "path": "competitions/wtf-ctf"
+      "path": "competitions/wtfctf"
     },
     {
       "editions": [
