@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: incognito-ctf-2021
+competition_id: incognito-ctf
+year: 2021
+name: INCOGNITO 2021
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Incognito 2.0
+  url: https://ctftime.org/event/1321
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: Edition indexed from confirmed-missing research; challenge materials not archived.
+  CTFtime "Incognito 2.0" held 2021; archive edition names map 3.0=2022, 5.0=2024,
+  7.0=2026.

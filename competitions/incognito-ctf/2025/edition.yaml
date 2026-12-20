@@ -1,0 +1,22 @@
+schema_version: '1.0'
+id: incognito-ctf-2025
+competition_id: incognito-ctf
+year: 2025
+name: INCOGNITO 2025
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Incognito 6.0
+  url: https://ctftime.org/event/2761
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: Edition indexed from confirmed-missing research; challenge materials not archived.
+  CTFtime "Incognito 6.0" held 28-29 Apr 2025; archive uses calendar-year edition
+  names.
