@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: h4ckc0n-ctf-2025
+competition_id: h4ckc0n-ctf
+year: 2025
+name: H4ckc0n 2025
+status: completed
+verification: verified
+dates:
+  start: '2025-08-29'
+  end: '2025-08-30'
+statistics:
+  participant_count: 45
+  challenge_count: null
+references:
+- title: CTFtime event 2905
+  url: https://ctftime.org/event/2905/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/h4ckc0n/2025
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null
