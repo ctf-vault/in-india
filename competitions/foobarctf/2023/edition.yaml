@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: foobarctf-2023
+competition_id: foobarctf
+year: 2023
+name: FooBarCTF 2023
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: FooBar CTF 2023
+  url: https://ctftime.org/event/1934
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'
