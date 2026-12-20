@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: bytebandits-ctf-2018
+competition_id: bytebandits-ctf
+year: 2018
+name: Byte Bandits 2018
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Byte Bandits CTF 2018
+  url: https://ctftime.org/event/596
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'
