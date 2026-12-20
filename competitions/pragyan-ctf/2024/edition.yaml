@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: pragyan-ctf-2024
+competition_id: pragyan-ctf
+year: 2024
+name: Pragyan 2024
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Pragyan CTF 2024
+  url: https://ctftime.org/event/2266
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'
