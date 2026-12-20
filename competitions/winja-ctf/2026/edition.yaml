@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: winja-ctf-2026
+competition_id: winja-ctf
+year: 2026
+name: Winja 2026
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: Winja CTF | Nullcon Goa 2026
+  url: https://ctftime.org/event/3160
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'
