@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: nullcon-hackim-ctf-2013
+competition_id: nullcon-hackim-ctf
+year: 2013
+name: nullconHackIM 2013
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: HackIM 2013
+  url: https://ctftime.org/event/61
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: 'Edition indexed from confirmed-missing research; challenge materials not archived.
+  Evidence: CTFtime event listing; edition absent from index/index.json.'

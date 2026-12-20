@@ -1,0 +1,21 @@
+schema_version: '1.0'
+id: nullcon-hackim-ctf-2017
+competition_id: nullcon-hackim-ctf
+year: 2017
+name: nullconHackIM 2017
+status: completed
+verification: corroborated
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: nullcon HackIM
+  url: https://ctftime.org/event/421
+  type: third_party_archive
+  accessed: '2026-12-19'
+challenge_materials_imported: false
+notes: Edition indexed from confirmed-missing research; challenge materials not archived.
+  CTFtime event "nullcon HackIM" listed under 2017; year inferred from event year.
